@@ -1,0 +1,9 @@
+transaction_id,customer,amount
+401,Alice,120
+402,Omar,85
+401,Alice,120
+403,Lina,200
+404,David,50
+402,Omar,95
+405,Sara,75
+404,David,50

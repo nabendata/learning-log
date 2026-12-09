@@ -1,0 +1,7 @@
+ticket_id,category,resolution_hours,customer_rating
+301,Login,2,5
+302,Billing,,4
+303,Technical,8,
+304,Login,4,3
+305,Billing,6,5
+306,Technical,,
