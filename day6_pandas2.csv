@@ -1,0 +1,9 @@
+shipment_id,city,weight_kg,delivery_days,status
+101,Berlin,12.5,2,Delivered
+102,Hamburg,8.0,3,Delivered
+103,Cologne,15.2,,Pending
+104,Munich,4.5,1,Delivered
+105,Bremen,,4,Delivered
+106,Leipzig,9.3,,Pending
+107,Dresden,7.1,2,Delivered
+108,Frankfurt,20.0,3,Delivered

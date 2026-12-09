@@ -1,0 +1,9 @@
+site_id,city,capacity_kw,energy_kwh,status
+201,Berlin,10,40,Active
+202,Hamburg,15,54,Active
+203,Cologne,12,30,Active
+204,Munich,20,90,Active
+205,Bremen,8,,Maintenance
+206,Leipzig,10,35,Active
+207,Dresden,16,64,Active
+208,Frankfurt,14,42,Active
