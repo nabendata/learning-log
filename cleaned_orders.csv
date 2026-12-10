@@ -1,0 +1,7 @@
+order_id,region,units,unit_price,status,order_value
+801,north,3,100.0,completed,300.0
+804,east,4,25.0,cancelled,100.0
+805,north,2,120.0,completed,240.0
+802,south,3,75.0,completed,225.0
+808,north,1,200.0,pending,200.0
+809,south,4,50.0,completed,200.0

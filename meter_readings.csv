@@ -1,0 +1,7 @@
+meter_id,consumption_kwh,reading_count
+601,125.5,12
+602,98.2,10
+603,error,invalid
+604,140.0,14
+605,,8
+606,110.3,

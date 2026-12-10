@@ -1,0 +1,6 @@
+order_id,region,units,unit_price,status
+803,west,,50.0,completed
+806,west,5,,completed
+807,east,-2,40.0,completed
+810,west,2,90.0,unknown
+811,east,0,60.0,completed

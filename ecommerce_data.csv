@@ -1,0 +1,13 @@
+order_id,region,units,unit_price,status
+801, north ,3,100, completed
+802,SOUTH,2,75,Completed
+803,West,error,50,completed
+804,East,4,25,cancelled
+805,NORTH,2,120,completed
+802, south ,3,75, completed
+806,west,5,,completed
+807,EAST,-2,40,completed
+808, north ,1,200,pending
+809,South,4,50,completed
+810,West,2,90,unknown
+811,East,0,60,completed
