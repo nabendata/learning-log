@@ -1,0 +1,10 @@
+booking_id,destination,transport,revenue
+901,Berlin,Train,80
+902,Hamburg,Bus,35
+903,Munich,Train,120
+904,Berlin,Bus,40
+905,Hamburg,Train,90
+906,Munich,Bus,60
+907,Berlin,Train,100
+908,Hamburg,Bus,45
+909,Munich,Train,150

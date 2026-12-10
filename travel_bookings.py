@@ -1,0 +1,27 @@
+import pandas as pd
+
+df = pd.read_csv("travel_bookings.csv")
+# total_revenue = df.groupby("destination")["revenue"].sum()
+# avg_revenue = df.groupby("destination")["revenue"].mean()
+# num_bookings = df.groupby("destination").size()
+# total_revenue_trans = df.groupby("transport")["revenue"].sum()
+
+# print(total_revenue)
+# print(avg_revenue)
+# print(num_bookings)
+# print(total_revenue_trans)
+
+destination_report= df.groupby("destination").agg(
+    total_revenue=("revenue", "sum"),
+    average_revenue=("revenue", "mean"),
+    highest_bookin=("revenue","max"),
+    lowest_booking=("revenue","min"),
+    booking_count=("revenue","count")
+).round(2)
+
+print(destination_report)
+print(destination_report.sort_values("total_revenue", ascending=False)["total_revenue"])
+print(destination_report.nlargest(2 ,"average_revenue")["average_revenue"])
+print(destination_report.nsmallest(1,"total_revenue")["total_revenue"])
+
+
