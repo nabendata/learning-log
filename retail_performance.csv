@@ -1,0 +1,10 @@
+order_id,region,channel,revenue,cost
+1,North,Online,500,300
+2,South,Store,400,250
+3,North,Store,300,180
+4,West,Online,600,350
+5,South,Online,700,400
+6,West,Store,200,150
+7,North,Online,400,220
+8,South,Store,300,200
+9,West,Online,500,280

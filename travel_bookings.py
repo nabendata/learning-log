@@ -29,3 +29,9 @@ print(df.groupby(["destination", "transport"]).agg(
     avg_revenue=("revenue", "mean"),
     booking_count=("revenue", "count")
 ))
+
+df["destination_total"] = df.groupby("destination")["revenue"].transform("sum")
+df["revenue_share %"] = df["revenue"] / df["destination_total"] *100
+df["revenue_share %"] = df["revenue_share %"].round(2)
+
+print(df)
