@@ -19,9 +19,13 @@ destination_report= df.groupby("destination").agg(
     booking_count=("revenue","count")
 ).round(2)
 
-print(destination_report)
-print(destination_report.sort_values("total_revenue", ascending=False)["total_revenue"])
-print(destination_report.nlargest(2 ,"average_revenue")["average_revenue"])
-print(destination_report.nsmallest(1,"total_revenue")["total_revenue"])
+# print(destination_report)
+# print(destination_report.sort_values("total_revenue", ascending=False)["total_revenue"])
+# print(destination_report.nlargest(2 ,"average_revenue")["average_revenue"])
+# print(destination_report.nsmallest(1,"total_revenue")["total_revenue"])
 
-
+print(df.groupby(["destination", "transport"]).agg(
+    total_revenue=("revenue", "sum"),
+    avg_revenue=("revenue", "mean"),
+    booking_count=("revenue", "count")
+))
