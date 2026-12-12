@@ -15,4 +15,4 @@ customers = pd.DataFrame({
 print(pd.merge(orders ,customers , on="customer_id",how="inner"))
 left_join_df = pd.merge(orders ,customers , on="customer_id",how="left")
 print(left_join_df)
-print(left_join_df["name"].isna())
+print(left_join_df[left_join_df["name"].isna()])
