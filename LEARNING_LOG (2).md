@@ -1,6 +1,6 @@
 # Data & AI — Learning Log
 
-**Updated:** 9 December 2026 | **Current:** Day 6 completed; Day 7 next.  
+**Updated:** 12 December 2026 | **Current:** Day 9 completed and reviewed; Day 10 next.  
 **Companion:** MASTER_ROADMAP.md
 
 ## Status key
@@ -67,6 +67,49 @@
 
 **Git:** End-of-day commit suggested; not verified.
 
+### Day 6 — 8–9 December 2026 | Pandas foundations
+- **Work:** DataFrame/Series, inspection, Boolean filtering, vectorization and descriptive statistics, as recorded in the recent session recap.
+- **Evidence:** GitHub commits [day6 pandas](https://github.com/nabendata/learning-log/commit/777f2524aa3c8ced78782789b96ba744a04b909e) and [day 6 3rd commit](https://github.com/nabendata/learning-log/commit/ed16f6ccd3769d59f456c95a8c708281e2e090f3). Source files not re-reviewed in this update.
+- **Outcome:** Prior session recorded complete; practiced, not independently reverified.
+
+### Day 7 — 9–10 December 2026 | Pandas cleaning and ETL
+- **Work:** DataFrame cleaning and e-commerce ETL according to the recent recap.
+- **Evidence:** [Cleaning commit](https://github.com/nabendata/learning-log/commit/5077bdd6defad2947e8e600eb60746591533ab3a) and [Day 7–8 mini-project](https://github.com/nabendata/learning-log/commit/01215b3b07baf8b860c9650eabe01db93d90d82c).
+- **Outcome:** Prior session recorded complete; source files not re-reviewed here.
+
+### Day 8 — 10–11 December 2026 | Grouping and aggregation
+- **Work:** `groupby()`, `agg()`, sorting and `transform()` according to prior recap; groupby and aggregation also demonstrated in Day 9 submissions.
+- **Evidence:** [Groupby exercises](https://github.com/nabendata/learning-log/commit/e6c31e5e6ac98328873b8390234755917f944458), [additional exercises](https://github.com/nabendata/learning-log/commit/ec530b453685307b336e6751d2c7a8f3dab26436).
+- **Outcome:** Prior session recorded complete. Earlier source files not re-reviewed; grouping and aggregation reviewed in Day 9.
+
+### Day 9 — 12 December 2026 | Joins, reconciliation and multi-table reporting
+
+| Exercise | Outcome | Evidence / notes |
+|---|---|---|
+| 1. Inner and left joins | Reviewed | Inner 4 rows, left 5; order 105 unmatched. Boolean filtering completed after syntax reminder. |
+| 2. Duplicate keys | Reviewed | Revenue inflated from 500 to 850; learner replaced manual deletion with `drop_duplicates()` and restored 500. |
+| 3. Merge validation | Reviewed | Used `validate="m:1"`; duplicate keys raised MergeError, cleaned table passed. |
+| 4. Outer join and reconciliation | Reviewed | `left_on`, `right_on`, `indicator=True`, `validate="m:1"`; 3 both, 1 left_only (employee 104 / OPS), 1 right_only (MKT / budget 60000). Used `groupby().size()` independently. |
+| 5. E-commerce profitability pipeline | Reviewed | Cleaned customer duplicates, merged three tables with validation, separated invalid orders 107 and 108, calculated revenue/profit by vectorization, grouped and sorted regional report, corrected CSV export. |
+
+**Final report verified against committed CSV:**
+
+| Region | Orders | Revenue (€) | Profit (€) |
+|---|---:|---:|---:|
+| Berlin | 3 | 750 | 300 |
+| Hamburg | 2 | 300 | 120 |
+| Munich | 1 | 100 | 40 |
+| Total | 6 | 1150 | 460 |
+
+- **Input:** 8 orders; 6 valid, 2 excluded by the exercise's missing-customer/product policy. This policy is synthetic, not a universal business rule.
+- **Strengths:** Independent integration of cleaning, joins, validation, Boolean filtering, vectorization and named aggregation; correct business totals; fixes applied promptly.
+- **Development:** Descriptive variable names (a GroupBy object is not a mask); standard spacing and readable multiline calls; avoid unnecessary copies; use Boolean `|`, `&`, `~` or `.isna().any(axis=1)` instead of adding Boolean conditions. Use explicit `.copy()` for filtered frames before modification when appropriate. Exact-row deduplication does not resolve conflicting records sharing a key; validation remains important.
+- **Correction:** `groupby("region")` created an index; `to_csv(index=False)` initially omitted region names. Learner removed `index=False`, and final CSV includes all four columns.
+- **Git verified:** [Initial joins](https://github.com/nabendata/learning-log/commit/9a64081ab57ea12c10014623b7f1b27e06ea89e4), [final project](https://github.com/nabendata/learning-log/commit/2388d4fa0bc0dbfaaa90e58e9286de32cb16720e), [final correction](https://github.com/nabendata/learning-log/commit/21ce33fea8062d504c4397599e7683a03f237f80), [regional_report.csv](https://github.com/nabendata/learning-log/blob/main/regional_report.csv).
+- **Assessment:** Session complete. Actual submitted code, screenshots and final CSV reviewed; complete final script not independently executed. Qualitative feedback: reasoning 9/10, correctness 9/10, independence 8.5/10, readability 7.5/10, debugging 9/10; overall 8.6/10, not a standardized assessment.
+- **Tutor process correction:** Initially restarted Pandas because the log was stale. Check latest GitHub commits and relevant session evidence before assigning each new lesson; do not treat commit messages alone as proof of mastery.
+- **Next:** Day 10 — pivot tables, crosstabs, `melt()` and multidimensional reporting.
+
 ## Current competency snapshot
 
 | Skill | Status | Next action |
@@ -81,28 +124,22 @@
 | Shallow copies and object references | Practiced/reviewed | Reinforce as needed in context |
 | Multiple return values / tuple unpacking | Introduced | Apply in a future independently reviewed exercise |
 | Dynamic department aggregation | Prior practice; Day 5 final implementation unverified | Review in future group-by task |
-| Git/GitHub | Practiced; Day 2 completion previously reported | Commit meaningful changes regularly |
+| Git/GitHub | Day 9 commits and CSV verified | Continue meaningful commits |
 | SQL | Prior learning; current fluency not reassessed | Benchmark later; avoid needless repetition |
-| Pandas fundamentals | Practiced/reviewed | Missing-data handling and cleaning next |
-| NumPy, visualization | Planned | Introduce progressively |
+| Pandas inspection, filtering, cleaning, vectorization | Practiced/reviewed in applied Day 9 work; earlier sessions not re-reviewed | Use in larger datasets |
+| Pandas grouping, named aggregation, sorting | Reviewed | Apply to multidimensional reporting |
+| Pandas joins, cardinality, validation, reconciliation | Reviewed | Apply in projects; avoid basic repetition |
+| Pivot tables, crosstabs, reshaping | Planned | Day 10 |
+| NumPy, visualization | Planned | Following sessions |
 | BI, APIs, pipelines at scale, cloud, LLMs, AI agents | Planned; basic pipeline concepts already practiced | Follow roadmap and adjust with progress |
 
-## Day 6 — 8–9 December 2026 | Pandas fundamentals
+## Day 10 — Next session
 
-- Exercise 1: DataFrame construction, shape, columns and dtypes reviewed; table print present in code.
-- Exercise 2: CSV loading, head/tail, shape, info and missing counts reviewed across submissions. Fixed empty CSV and unnecessary print(info()); correctly answered Boolean sum example (2).
-- Exercise 3: All three filters reviewed (6, 3, 2 rows); combined conditions correct. Separate variables requested but not used.
-- Exercise 4: Vectorized shipping cost and column selection reviewed; all values correct, including NaN; column spelling corrected in later submission.
-- Exercise 5: All six metrics reviewed (142.90, 20.41, 10.75, 34.00, 7, 2.5); describe output and average formatting corrected.
-- Exercise 6: Solar mini-project core logic reviewed. Total 355 kWh, mean 50.71 kWh, mean site yield 3.59 kWh/kW; Berlin, Hamburg, Munich, Dresden qualify. Initially omitted active-status condition and used isna().count(); both corrected in final visible code. Missing-count output not visible in final screenshot. Dimensions not demonstrated; redundant full filtered table, units and two-decimal formatting remain incomplete. Session closed without further repetition.
-- Strengths: Boolean indexing, vectorization, numerical accuracy, independent application to new dataset.
-- Reinforce in context: return versus display, count versus sum, business requirement completeness, naming and report formatting. Missing-data handling not yet taught.
-- Git: VS Code history shows Day 6 local commits; final revision commit and remote push not verified.
-- Evidence: screenshot review, not independent execution of learner code. Day 5 final report remains unverified.
+**Objective:** Pivot tables, crosstabs and reshaping with `melt()`; multidimensional business reporting. Introduce one verified exercise at a time, then an applied challenge. Build on existing aggregation skills without repeating basic groupby or joins.
 
-## Day 7 — Next session
+**Preparation:** Review this log and latest GitHub changes. Check whether Day 10 has already begun before assigning exercises. Execute reference checks where feasible and distinguish independently verified results from code review.
 
-Pandas cleaning: missing-data policies, nullable types, duplicates, string normalization and validation. Use a new realistic dataset; avoid repeating manual Python cleaning or basic inspection. Assign one verified exercise at a time.
+**Completion evidence:** Review submitted code/output, document corrections and Git evidence, and update this log and roadmap.
 
 ## Template for future sessions
 
@@ -120,3 +157,5 @@ Pandas cleaning: missing-data policies, nullable types, duplicates, string norma
 ## Evidence limitations
 
 Days 1–4 are reconstructed from available earlier session summaries and conversation excerpts; original code for every exercise was not re-examined for this log. Day 5 is based on the current conversation and its reported screenshot reviews, not independent execution of the learner's entire code. No skill is marked permanently mastered here. Update entries with original submissions or explicit verification when available.
+
+Days 6–8 are reconstructed from recent recaps and verified commit metadata, not a fresh review of each source file. Day 9 is supported by direct screenshot, code and CSV inspection. Dates reflect session/commit ranges where sessions crossed midnight.

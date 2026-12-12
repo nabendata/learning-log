@@ -1,9 +1,9 @@
 # Data & AI — Career Transition
 ## Master roadmap
 
-**Version:** 1.1 | **Updated:** 9 December 2026  
+**Version:** 1.1 | **Updated:** 12 December 2026  
 **Start:** 4 December 2026 | **Planning horizon:** approximately six months, through early June 2027  
-**Current stage:** Day 6 completed; solar mini-project core logic reviewed, minor reporting gaps remain. Day 7 next.
+**Current stage:** Day 9 completed and reviewed; Day 10 next.
 
 ## 1. Objective
 
@@ -26,10 +26,11 @@ Timing is provisional. Move forward when the exit criteria are met, not merely w
 
 ## 3. Immediate plan: next sessions
 
-- **Day 6 (completed):** Pandas inspection, filtering, vectorization, statistics and solar mini-project.
-- **Day 7:** Pandas missing-data handling, duplicates, nullable types, string normalization and validation.
-- **Following sessions:** Grouping and aggregation, sorting, joins, exploration and visualization. Introduce one new exercise at a time.
-- Reinforce Python references, dictionary aggregation and function contracts briefly in context, not through repetitive standalone drills.
+- **Progress through Day 9:** Python fundamentals, CSV/ETL, Pandas filtering, cleaning, grouping, joins and validation practiced. Day 9 multi-table profitability report and corrected CSV reviewed on GitHub; final script not independently executed. See LEARNING_LOG.md for evidence distinctions.
+- **Day 10:** Pivot tables, crosstabs, reshaping with `melt()` and multidimensional reporting.
+- **Following sessions:** NumPy fundamentals, exploratory analysis, visualization and first documented portfolio project. Sequence adapts to actual performance; one verified exercise at a time.
+- Reinforce readable code, descriptive names, explicit validation, and clean data transformations in context. Avoid reassigning mastered basics.
+- Day 9 project is a useful portfolio precursor, not yet a polished portfolio project. Add documentation, reproducibility and checks during portfolio work.
 - Review the Day 5 reporting mini-project if its code is submitted; do not require a repeat solely to mark the session finished.
 
 ## 4. Portfolio progression
@@ -43,7 +44,7 @@ Each project should have a README, setup instructions, representative sample inp
 
 ## 5. Study and assessment protocol
 
-- Review LEARNING_LOG.md and relevant earlier submissions before assigning a lesson.
+- Review LEARNING_LOG.md, latest GitHub commits and relevant earlier submissions before assigning a lesson. If the log is stale, reconcile evidence first; commit messages alone do not prove mastery.
 - Check requirements, function signatures, datasets and expected outputs; execute reference checks where feasible before assigning exercises. Clearly disclose any checks not performed.
 - Present one exercise at a time, with clear input/output and genuinely new objectives. Use progressive hints; provide full solutions only when requested.
 - Review submitted code for correctness, readability and efficiency. Distinguish introduced, practiced, reviewed, self-reported and mastered skills. Do not equate one correct example with mastery.
