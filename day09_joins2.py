@@ -16,14 +16,14 @@ customers = pd.DataFrame({
 #     "name": ["Anna", "Omar", "Julia"]
 # })
 
-left_join_df = pd.merge(orders , customers , on ="customer_id",how="left")
-print(left_join_df)
-print(orders["amount"].sum())
-print(left_join_df["amount"].sum())
-#Omar now has 4 orders
+# left_join_df = pd.merge(orders , customers , on ="customer_id",how="left", validate="m:1")
+# print(left_join_df)
+# print(orders["amount"].sum())
+# print(left_join_df["amount"].sum())
+# #Omar now has 4 orders
 
 cleaned_customers = customers.drop_duplicates()
-left_join_df = pd.merge(orders , cleaned_customers , on ="customer_id",how="left")
+left_join_df = pd.merge(orders , cleaned_customers , on ="customer_id",how="left", validate="m:1")
 print(left_join_df)
 print(orders["amount"].sum())
 print(left_join_df["amount"].sum())
