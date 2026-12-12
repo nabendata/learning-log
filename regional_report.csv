@@ -1,4 +1,4 @@
-order_count,total_revenue,total_profit
-3,750.0,300.0
-2,300.0,120.0
-1,100.0,40.0
+region,order_count,total_revenue,total_profit
+Berlin,3,750.0,300.0
+Hamburg,2,300.0,120.0
+Munich,1,100.0,40.0

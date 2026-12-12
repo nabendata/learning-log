@@ -34,4 +34,4 @@ valid_orders["profit"] = valid_orders["quantity"]*(valid_orders["price"]-valid_o
 print(valid_orders , "valid orders :" ,len(valid_orders))
 regional_report = valid_orders.groupby("region").agg(order_count =("revenue","count"),total_revenue = ("revenue","sum"),total_profit = ("profit","sum")).sort_values("total_profit",ascending=False)
 print(regional_report)
-regional_report.to_csv("regional_report.csv" , index=False)
+regional_report.to_csv("regional_report.csv" )
