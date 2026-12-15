@@ -1,3 +1,5 @@
+import pandas as pd
+
 data = {
     "department": ["IT", "Finance", "HR"],
     "January": [45, 28, 16],
@@ -6,3 +8,22 @@ data = {
 }
 
 df = pd.DataFrame(data)
+
+report = df.melt(
+    id_vars="department",
+    value_vars=[
+        "January",
+        "February",
+        "March"
+    ],
+    var_name="month",
+    value_name="headcount"
+)
+print(report)
+print(report.groupby("month")["headcount"].sum())
+report = report.reset_index()
+print(report.pivot(
+    index="department",
+    columns="month",
+    values="headcount"
+    ))
