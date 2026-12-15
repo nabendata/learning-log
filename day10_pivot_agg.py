@@ -1,0 +1,39 @@
+import pandas as pd
+
+data = {
+    "region": [
+        "North", "North", "North",
+        "South", "South", "South", "South"
+    ],
+    "channel": [
+        "Online", "Online", "Store",
+        "Online", "Store", "Store", "Partner"
+    ],
+    "revenue": [
+        1200, 800, 1500, 1000, 700, 1300, 500
+    ],
+    "cost": [
+        700, 500, 900, 600, 400, 800, 300
+    ],
+    "status": [
+        "Completed", "Returned", "Completed",
+        "Completed", "Returned", "Completed",
+        "Completed"
+    ]
+}
+
+
+
+df = pd.DataFrame(data)
+df["profit"] = df["revenue"]- df["cost"]
+
+pivot = df.pivot_table(
+    index= "region",
+    columns="channel",
+    values="profit",
+    fill_value=0,
+    aggfunc="sum",
+    margins=True,
+    margins_name="All"
+)
+print(pivot)
