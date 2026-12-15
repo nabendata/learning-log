@@ -37,3 +37,48 @@ pivot = df.pivot_table(
     margins_name="All"
 )
 print(pivot)
+
+report = pd.crosstab(
+    df["region"],
+    df["status"],
+    normalize="index"
+)
+
+report = report * 100
+report = report.round(2)
+print(report)
+
+# report = pd.crosstab(
+#     df["region"],
+#     df["status"],
+#     normalize="columns"
+# )
+
+# report = report * 100
+# report = report.round(2)
+# print(report)
+
+# report = pd.crosstab(
+#     df["region"],
+#     df["status"],
+#     normalize="all"
+# )
+
+# report = report * 100
+# report = report.round(2)
+# print(report)
+
+# report = pd.crosstab(
+#     df["region"],
+#     df["status"],
+# )
+
+# report = report.round(2)
+# print(report)
+
+highest_region = report["Returned"].idxmax()
+print(highest_region)
+
+difference = report["Returned"].max() - report["Returned"].min()
+
+print(round(difference, 2))
