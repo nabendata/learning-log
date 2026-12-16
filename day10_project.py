@@ -35,4 +35,11 @@ Profitability_matrix = df.pivot_table(
     fill_value= 0,
     margins=True
 )
-# Transaction_quality =
+Transaction_quality = pd.crosstab(
+    df["region"],
+    df["status"],
+    normalize="index"
+)
+Transaction_quality = Transaction_quality * 100
+Transaction_quality = Transaction_quality.round(2)
+print(Transaction_quality)
