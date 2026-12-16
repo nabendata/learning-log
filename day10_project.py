@@ -46,16 +46,19 @@ print(Transaction_quality)
 
 
 print("-----------------------------------")
-Profitability_matrix = df.pivot_table(
-    index= "region",
-    columns="channel",
-    values="profit",
-    aggfunc="sum",
-    fill_value= 0,
-)
 print(Profitability_matrix)
-df = Profitability_matrix.reset_index()
-print(df.melt(
+matrix = Profitability_matrix.reset_index()
+matrix = matrix[matrix["region"] != "All"]
+print("-----------------------------------")
+
+print(matrix)
+long_report = matrix.melt(
     id_vars="region",
-    value_vars=["Online","Partner","Store"]
-))
+    value_vars=["Online","Partner","Store"],
+    value_name="profit"
+)
+
+regional.to_csv("regional_summary.csv")
+Profitability_matrix.to_csv("profit_matrix.csv")
+Transaction_quality.to_csv("transaction_quality.csv")
+long_report.to_csv("long_format_profit.csv")
