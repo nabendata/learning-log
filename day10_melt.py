@@ -19,6 +19,7 @@ report = df.melt(
     var_name="month",
     value_name="headcount"
 )
+print("-----------------------------")
 print(report)
 print(report.groupby("month")["headcount"].sum())
 report = report.reset_index()

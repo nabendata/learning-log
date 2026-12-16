@@ -43,14 +43,19 @@ Transaction_quality = pd.crosstab(
 Transaction_quality = Transaction_quality * 100
 Transaction_quality = Transaction_quality.round(2)
 print(Transaction_quality)
-print("-----------------------------------")
-print(Profitability_matrix)
 
-print(Profitability_matrix.melt(
+
+print("-----------------------------------")
+Profitability_matrix = df.pivot_table(
+    index= "region",
+    columns="channel",
+    values="profit",
+    aggfunc="sum",
+    fill_value= 0,
+)
+print(Profitability_matrix)
+df = Profitability_matrix.reset_index()
+print(df.melt(
     id_vars="region",
-    value_vars=["Online",
-                "Partner",
-                "Store"],
-    var_name="channel",
-    value_name="Profit"
+    value_vars=["Online","Partner","Store"]
 ))
