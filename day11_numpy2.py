@@ -22,4 +22,19 @@ print(arr.sum(axis = 0))
 print(arr.mean(axis = 1))
 print(arr.max(axis = 0))
 
+print("===============================")
+mask = arr > 1500
+print(arr[mask])
+print(arr[mask].size)
+print(mask.sum(axis = 1))
+mask2 = (arr >= 1000) & (arr <= 1500)
+print(arr[mask2])
 
+print("broadcastin  ö===============================")
+prices = np.array([0.20, 0.40, 0.60, 0.80])
+
+energy_kwh = arr / 1000
+cost = energy_kwh * prices
+print(cost)
+print(cost.sum(axis = 1))
+print(cost.sum())
