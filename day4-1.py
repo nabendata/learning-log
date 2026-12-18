@@ -1,3 +1,6 @@
+# Day 4 — Reusable sales analysis functions
+# Define functions for revenues, quantities, average revenue, filtering by revenue and identifying the top product.
+
 sales = [
     {"product": "Laptop", "quantity": 12, "price": 899.99},
     {"product": "Monitor", "quantity": 18, "price": 249.50},

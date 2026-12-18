@@ -1,3 +1,6 @@
+# Day 9 — Join validation and duplicates
+# Detect the risk of duplicate customer keys, deduplicate lookup records, validate a many-to-one merge and compare amount totals.
+
 import pandas as pd
 
 orders = pd.DataFrame({

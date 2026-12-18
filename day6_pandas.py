@@ -1,3 +1,6 @@
+# Day 6 — Pandas shipment analysis
+# Load shipment data from CSV, filter rows using Boolean conditions, calculate shipping costs and summarize delivery statistics.
+
 import pandas as pd
 
 # products = [

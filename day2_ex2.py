@@ -1,3 +1,6 @@
+# Day 2 — Employee pay dictionary
+# Access and update dictionary fields, calculate weekly pay and estimate monthly pay.
+
 employee = {
     "name": "Adam",
     "hours": 30,

@@ -1,3 +1,6 @@
+# Pandas exercise — Travel booking aggregation
+# Practice grouped revenue summaries by destination and transport, then use transform to calculate booking-level shares of destination revenue.
+
 import pandas as pd
 
 df = pd.read_csv("travel_bookings.csv")

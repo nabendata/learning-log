@@ -1,3 +1,6 @@
+# Day 2 — Weekly sales analysis
+# Calculate average sales, count above-average days, filter sales above 1500 and assess the weekly total.
+
 sales = [1250, 980, 1570, 890, 2100, 2450, 1800]
 avg = sum(sales)/len(sales)
 print("avg ", avg)

@@ -1,3 +1,6 @@
+# Day 1 — Sales validation
+# Exclude negative sales values and summarize the remaining sales with count, sum, mean and maximum.
+
 sales = [120, 85, 200, 0, 150, -20, 90, 300]
 valid_sales = []
 for sale in sales:

@@ -1,3 +1,6 @@
+# Day 7 — Missing-value handling
+# Separate rated support tickets, estimate missing resolution hours with the median and retain the original table for comparison.
+
 import pandas as pd
 
 df = pd.read_csv("support_tickets.csv")

@@ -1,3 +1,6 @@
+# Day 10 — Reshaping headcount records
+# Convert monthly department headcounts from wide to long format, aggregate by month and pivot the data back.
+
 import pandas as pd
 
 data = {

@@ -1,3 +1,7 @@
+# Day 12 — Exercise 4: scatter plots
+# Visualize the association between campaign advertising spend and revenue and inspect an unusually low-performing campaign.
+# Practice marker size, color and transparency; correlation alone does not establish causation.
+
 import pandas as pd
 import matplotlib.pyplot as plt
 

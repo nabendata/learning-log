@@ -1,3 +1,7 @@
+# Day 12 — Mini-project: restaurant performance dashboard
+# Aggregate synthetic restaurant data by week and branch, visualize revenue, expenses, profits and waiting times in four subplots.
+# Investigate the relationship between orders and waiting times and export the dashboard as a PNG.
+
 import pandas as pd
 import matplotlib.pyplot as plt
 

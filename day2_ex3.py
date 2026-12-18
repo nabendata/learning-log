@@ -1,3 +1,6 @@
+# Day 2 — Employee payroll analysis
+# Calculate weekly pay per employee and total payroll, filter employees by hours and identify the highest-paid employee.
+
 employees = [
     {"name": "Adam", "hours": 40, "rate": 15},
     {"name": "Sara", "hours": 30, "rate": 16},

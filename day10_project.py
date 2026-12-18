@@ -1,3 +1,7 @@
+# Day 10 — Mini-project: multidimensional sales reports
+# Calculate regional performance, build a region-channel profitability matrix and normalized transaction-status crosstab.
+# Convert the profit matrix to long format and export the four reporting tables.
+
 import pandas as pd
 
 data = {

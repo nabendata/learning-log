@@ -1,3 +1,6 @@
+# Day 12 — Exercise 3: histograms
+# Investigate the distribution of parcel delivery times using explicit ten-minute bins and customized bar styling.
+
 import pandas as pd
 import matplotlib.pyplot as plt
 

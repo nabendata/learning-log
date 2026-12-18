@@ -1,3 +1,6 @@
+# Day 8 — Retail profitability analysis
+# Derive profit, aggregate results by region and sales channel, calculate regional profit shares and identify top-profit records.
+
 import pandas as pd
 
 df = pd.read_csv("retail_performance.csv")

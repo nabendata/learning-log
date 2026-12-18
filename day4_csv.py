@@ -1,3 +1,7 @@
+# Day 4 — CSV department reporting
+# Read employee records from CSV, convert numeric fields, and aggregate salary totals and counts by department.
+# Calculate average salaries and export department_report.csv.
+
 import csv
 
 with open("employees.csv", "r") as file:

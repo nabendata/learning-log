@@ -1,3 +1,6 @@
+# Pandas mini-project — Solar installation analysis
+# Inspect missing values, derive energy yield per unit of capacity, filter active high-yield installations and summarize recorded energy.
+
 import pandas as pd
 
 df = pd.read_csv("solar_installations.csv")

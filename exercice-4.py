@@ -1,3 +1,6 @@
+# Day 1 — Price and discount functions
+# Write reusable functions for a price total and a percentage discount.
+
 def calculate_total(prices):
     result = sum(prices)
     return result

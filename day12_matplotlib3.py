@@ -1,3 +1,6 @@
+# Day 12 — Exercise 5: subplots
+# Compare monthly revenue and expenses with line charts, calculate profit and color loss months differently in a second subplot.
+
 import pandas as pd
 import matplotlib.pyplot as plt
 

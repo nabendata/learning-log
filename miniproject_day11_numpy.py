@@ -1,3 +1,7 @@
+# Day 11 — Mini-project: solar energy performance analysis
+# Calculate production by site and day, identify the highest-producing site and compute revenue using daily prices.
+# Reshape site targets for broadcasting and count below-target days per site.
+
 import numpy as np 
 
 sites = np.array(["Berlin", "Hamburg", "Munich", "Leipzig"])

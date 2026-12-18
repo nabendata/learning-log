@@ -1,3 +1,6 @@
+# Pandas exercise — Numeric data conversion
+# Convert meter consumption and reading counts to numeric types, coerce invalid values to missing, and summarize valid consumption.
+
 import pandas as pd
 
 df = pd.read_csv("meter_readings.csv")

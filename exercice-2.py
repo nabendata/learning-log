@@ -1,3 +1,6 @@
+# Day 1 — Customer order record
+# Store order details in a dictionary, append an item and format the order summary.
+
 order = {"Customer": "Alex",
             "Order-number": 105,
             "Items": ["Burger", "Fries", "Cola"],

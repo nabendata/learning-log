@@ -1,3 +1,6 @@
+# Day 12 — Exercise 2: bar charts
+# Sort warehouse order volumes, highlight the top warehouse, and annotate bars with order counts.
+
 import matplotlib.pyplot as plt
 import pandas as pd
 

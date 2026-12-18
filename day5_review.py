@@ -1,3 +1,6 @@
+# Day 5 — Employee salary analysis
+# Filter IT employees, compute total and average IT salary, identify the highest-paid IT employee and compare with the overall average.
+
 
 employees = [
     {"name": "Adam", "department": "IT", "salary": 4200},

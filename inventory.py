@@ -1,3 +1,6 @@
+# Pandas exercise — Inventory text normalization
+# Clean product names, category labels and supplier codes with vectorized string methods while working on a copy.
+
 import pandas as pd
 
 df = pd.read_csv("inventory.csv")

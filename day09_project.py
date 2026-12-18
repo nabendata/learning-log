@@ -1,3 +1,7 @@
+# Day 9 — Mini-project: regional sales reporting
+# Join orders with deduplicated customers and products, validate lookup cardinality, and separate orders with missing lookup data.
+# Calculate revenue and profit for valid orders, aggregate by region and export regional_report.csv.
+
 import pandas as pd
 
 orders = pd.DataFrame({

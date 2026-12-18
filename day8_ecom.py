@@ -1,3 +1,7 @@
+# Day 8 — Mini-project: e-commerce data quality pipeline
+# Deduplicate orders, standardize text, convert numeric fields and validate units, prices, regions and statuses.
+# Separate accepted and rejected records, reconcile row counts, summarize completed sales and export both tables.
+
 import pandas as pd
 
 df = pd.read_csv("ecommerce_data.csv")

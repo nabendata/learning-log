@@ -1,3 +1,6 @@
+# Day 3 — Dictionary operations
+# Update product details, add and remove keys, and iterate through dictionary items.
+
 product = {
     "name": "Alex",
     "price": 25,

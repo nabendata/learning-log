@@ -1,3 +1,7 @@
+# Day 5 — Advanced cleaning and report draft
+# Use per-record copies, string normalization, numeric conversion, exception handling and positive-salary validation.
+# Practice creating a report function for valid and rejected records; the reporting section is an unfinished learning draft.
+
 
 employees = [
     {"name": " Adam ", "department": "it", "salary": "4200"},

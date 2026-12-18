@@ -1,3 +1,6 @@
+# Day 10 — Pivoting energy production
+# Reshape city and energy-source production records into a wide-format comparison table and reset the index.
+
 import pandas as pd
 
 data = {

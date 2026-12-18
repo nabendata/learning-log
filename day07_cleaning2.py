@@ -1,3 +1,6 @@
+# Day 7 — Duplicate transaction handling
+# Count full-row and transaction-ID duplicates, keep the last record per transaction ID, and summarize the cleaned amounts.
+
 import pandas as pd
 
 df = pd.read_csv("transactions.csv")

@@ -1,3 +1,7 @@
+# Day 2 — Mini-project: restaurant sales analyzer
+# Calculate product revenue, total revenue and units sold; identify best sellers and highest-revenue products.
+# Report above-threshold products and each product's percentage contribution to revenue.
+
 products = [
     {"name": "Burger", "price": 12.5, "quantity": 85},
     {"name": "Fries", "price": 4.5, "quantity": 120},

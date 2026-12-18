@@ -1,3 +1,6 @@
+# Day 10 — Pivot tables and crosstabs
+# Calculate profit by region and channel with totals, create a regional order-status percentage table, and compare return rates.
+
 import pandas as pd
 
 data = {

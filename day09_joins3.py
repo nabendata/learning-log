@@ -1,3 +1,6 @@
+# Day 9 — Outer joins and unmatched keys
+# Merge employee and department data using different key names, validate cardinality and inspect unmatched rows on each side.
+
 import pandas as pd
 
 employees = pd.DataFrame({

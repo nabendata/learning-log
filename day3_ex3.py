@@ -1,3 +1,6 @@
+# Day 3 — Weekly sales dictionary
+# Calculate weekend sales and their revenue share, find the daily average, and classify days by sales performance.
+
 sales = {
     "Monday": 1200,
     "Tuesday": 950,

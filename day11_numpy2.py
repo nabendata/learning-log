@@ -1,3 +1,7 @@
+# Day 11 — Indexing, aggregation, masking and broadcasting
+# Select rows, columns and slices; aggregate along axes and filter consumption values with Boolean masks.
+# Apply variable energy prices by broadcasting and calculate costs per machine and overall.
+
 import numpy as np
 
 energy_consumption = [

@@ -1,3 +1,6 @@
+# Day 5 — Basic employee data cleaning
+# Normalize names and departments, convert salaries to integers and exclude records with missing salaries.
+
 
 employees = [
     {"name": " Adam ", "department": "IT", "salary": "4200"},

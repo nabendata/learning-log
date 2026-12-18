@@ -1,3 +1,6 @@
+# Day 9 — Inner and left joins
+# Combine orders with customer information, compare join behavior, and identify orders with missing customer matches.
+
 import pandas as pd
 
 orders = pd.DataFrame({

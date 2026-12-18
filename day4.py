@@ -1,3 +1,6 @@
+# Day 4 — Product revenue analysis
+# Calculate quantities and product revenues, identify high-revenue products, and compare their average and revenue shares.
+
 sales = [
     {"product": "Burger", "quantity": 25, "price": 8.5},
     {"product": "Fries", "quantity": 40, "price": 4.0},

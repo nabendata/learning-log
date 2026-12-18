@@ -1,3 +1,6 @@
+# Day 12 — Exercise 1: line charts
+# Visualize daily parcel deliveries with a labeled line chart, circular markers and horizontal grid lines.
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
