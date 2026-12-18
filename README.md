@@ -52,6 +52,6 @@ Some exercises read or write local CSV files. The dashboard script writes `resta
 
 Exploratory analysis, SQL and BI, data pipelines, APIs, cloud fundamentals, and practical AI automation and agent development.
 
-[Learning log](LEARNING_LOG%20%282%29.md) · [Master roadmap](MASTER_ROADMAP%20%282%29.md)
+[Learning log](LEARNING_LOG.md) · [Master roadmap](MASTER_ROADMAP%20%282%29.md)
 
 Documentation has been assisted by an AI tutor; exercise solutions are preserved as learning work, including corrections and draft attempts.
