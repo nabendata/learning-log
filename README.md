@@ -20,6 +20,8 @@ This repository contains learning exercises and evolving solutions, not producti
 
 A synthetic dataset of three branches over four weeks. The analysis compares weekly revenue and expenses, ranks branch profit, and explores waiting times and their relationship to order volume.
 
+Analysis note: inspect scatter plots for outliers before interpreting correlation coefficients; a single unusual observation can substantially affect the result.
+
 ## Learning progression
 
 | Session | Topics | Exercises and projects |
