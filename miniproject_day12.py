@@ -26,7 +26,7 @@ data = {
 }
 
 df = pd.DataFrame(data)
-fig, axes = plt.subplots(2, 2, figsize=(11, 8))
+fig, axes = plt.subplots(2, 2, figsize=(8, 6))
 df["profit"] = df["revenue"]-df["expenses"]
 print(df)
 weekly = df.groupby("week")[["revenue","expenses"]].sum()
