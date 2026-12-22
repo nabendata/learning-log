@@ -1,0 +1,14 @@
+import pandas as pd
+
+df = pd.DataFrame({
+    "date": ["2026-01-05", "2026-01-18", "2026-02-10",
+             "2026-02-25", "2026-03-12"],
+    "revenue": [1200, 1800, 1500, 2200, 3000]
+})
+
+df["date"] = pd.to_datetime(df["date"])
+df["year"] = df["date"].dt.year
+df["month"] = df["date"].dt.month
+df["weekday"] = df["date"].dt.day_name()
+
+print(df.dtypes)
