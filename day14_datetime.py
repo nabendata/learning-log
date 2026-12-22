@@ -12,3 +12,7 @@ df["month"] = df["date"].dt.month
 df["weekday"] = df["date"].dt.day_name()
 
 print(df.dtypes)
+df["is_weekend"] = ((df["weekday"] == "Sunday" )| (df["weekday"] == "Saturday") )
+print(df)
+print(df[df["month"]== 2])
+print(df.groupby("month")["revenue"].sum())
