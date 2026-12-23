@@ -33,7 +33,9 @@ growth = monthly.pct_change() * 100
 growth = growth.round(2)
 print("===================================")
 #print(growth.values)
-df2 = {"revenue":monthly,"growth_pct":growth.values}
+df2 = {"revenue":monthly,"growth_pct":growth}
 df2=pd.DataFrame(df2)
-print(df2.idxmax().dt.month_name())
+print(df2["growth_pct"].idxmax().month_name())
 print(df2[df2["growth_pct"]<0])
+print("===================================")
+
