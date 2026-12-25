@@ -13,5 +13,8 @@ df["previous_oder_date"]=df.groupby("customer_id")["order_date"].shift(1)
 #print(df["days_since_previous"].isna().sum())
 df["days_since_previous"]=df["order_date"]-df["previous_oder_date"]
 
+var_again = df[(df["order_number"]==2) & (df["days_since_previous"]<=timedelta(days=30))].count()
+print(var_again / 250 * 100)
 
-print(df)
+#second_order = df[df["order_number"]==2]["customer_id"].count()
+#print(second_order)
