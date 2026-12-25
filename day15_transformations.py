@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
@@ -26,4 +27,16 @@ var = result.groupby(["category","month"])["revenue"].transform("sum")
 result = result.assign(category_month_revenue = var ,
                        order_share_pct = result["revenue"]/var * 100)
 result=result[["order_id", "category", "month", "revenue", "category_month_revenue", "order_share_pct"]]
-print(result.nlargest(5,"order_share_pct").round({"order_share_pct" : 2}))
+#print(result.nlargest(5,"order_share_pct").round({"order_share_pct" : 2}))
+
+condition = [
+    result["order_share_pct"] >= 3,
+    result["revenue"] >= 300
+]
+
+choices = ["High share" , "High value"]
+
+result["order_type"] = np.select(condition , choices , default="Standard")
+print(result.groupby("order_type")["revenue"].agg(["sum","count"]).sort_values("count",ascending=False))
+
+
